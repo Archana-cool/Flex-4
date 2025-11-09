@@ -1,0 +1,23 @@
+h1{
+    color: blue;
+}
+.first{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.first div{
+      background-color: yellow;
+      transform: rotate(-10deg);
+      margin-top: 20px;
+}
+.second{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+.second div{
+    background-color: lightgreen;
+    margin-top: 30px;
+    transform: rotate(-10deg);
+}
